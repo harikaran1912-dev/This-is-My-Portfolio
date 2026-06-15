@@ -1,0 +1,277 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.navbarlinks {
+    display: flex;
+    gap: 20px;
+
+}
+
+.navbarlinks a {
+    text-decoration: none;
+    color: #A27A86;
+}
+
+.navbarlinks a:hover {
+    text-decoration: underline;
+    color: #A27A86;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.side-navbar {
+    background-color: #A27A86;
+    width: 40%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    padding: 20px;
+    color: #fff;
+    transition: 2s;
+}
+
+.side-navbar-links {
+    margin-bottom: 20px;
+}
+
+.side-navbar-links a {
+    text-decoration: none;
+    color: #fff
+}
+
+.side-navbar-links a:hover {
+    text-decoration: underline;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 90px;
+    margin-right: 30px;
+
+}
+
+.header-button {
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #fff;
+    background-color: #000;
+    border-radius: 10px;
+    border: none;
+}
+
+.small-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: 60%;
+
+}
+
+.service {
+    padding: 50px;
+}
+
+.service-container2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    padding: 30px;
+}
+
+.service-container2 div {
+    border: none;
+    background-color: #DAE7FF;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.product-item img {
+    width: 250px;
+    height: 250px;
+    padding: 30px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding-left: 20px;
+    padding-right: 50px;
+    flex-direction: row;
+}
+
+.product-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.product-item button {
+    padding: 10px 15px;
+    background-color: #B0CCFF;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    position: absolute;
+    top: 60%;
+}
+
+.news {
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.news input {
+    width: 900px;
+    height: 30px;
+    border: 2px solid;
+    margin-top: 20px;
+}
+
+.news button {
+    padding: 10px 20px;
+    background-color: #A27A86;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-container {
+    margin-top: 30px;
+    padding: 40px;
+    background-color: #A27A86;
+    color: #fff;
+}
+
+.product-section {
+    margin-top: 20px;
+}
+
+.product-search input {
+    width: 900px;
+    border: solid #000 2px;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.product-search {
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    padding: 10px;
+}
+
+.products {
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.product-box img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.product-box {
+    text-align: center;
+    flex-basis: 20%;
+}
+.contact-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+.container{
+    background-color: #A27A86;
+    border: none;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 100%;
+    padding: 30px;
+    margin-bottom: 50px;
+}
+.container h1{
+    color: #fff;
+    margin-bottom: 30px;
+}
+input ,textarea{
+    width: 80%;
+    padding: 20px 30px;
+    border: 1px solid #000;
+    border-radius: 10px;
+
+}
+.container div{
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    padding-left: 30px;
+     color: #fff;
+
+}
+.container button{
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    margin-left: 200px;
+}
+
+@media screen and (max-width:700px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbarlinks a {
+        display: none;
+    }
+
+    .small-img {
+        display: none;
+    }
+
+    .service-container1 {
+        display: none;
+    }
+
+    .service-container2 {
+        flex-direction: column;
+    }
+   
+
+}

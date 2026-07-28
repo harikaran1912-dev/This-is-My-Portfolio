@@ -272,6 +272,11 @@ input ,textarea{
     .service-container2 {
         flex-direction: column;
     }
+    .products{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
    
 
 }

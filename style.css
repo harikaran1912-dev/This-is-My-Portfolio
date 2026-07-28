@@ -258,7 +258,7 @@ input ,textarea{
     margin-left: 200px;
 }
 
-@media screen and (max-width:600px) {
+@media screen and (max-width:750px) {
     .menu-toggle {
         display: block;
     }
@@ -282,11 +282,11 @@ input ,textarea{
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 20px;
+        gap: 10px;
         padding: 10px;
     }
     .news input{
-        width: 90%;
+        width: 70%;
         padding: 12px;
         font-size: 16px;
         box-sizing: border-box;
@@ -295,15 +295,15 @@ input ,textarea{
          display: flex;
         flex-wrap: wrap;
         justify-content:space-between;
-        gap: 15px;
+        gap: 10px;
     }
     .products-box{
-        width: 100%;
+        width: 90%;
         height: auto;
         display: block;
     }
     .product-search input{
-         width: 90%;
+         width: 70%;
         padding: 12px;
         font-size: 16px;
         box-sizing: border-box;

@@ -65,8 +65,9 @@ body {
     display: flex;
     justify-content: center;
     gap: 50px;
-    padding: 90px;
     margin-right: 30px;
+    padding-bottom: 40px;
+    padding-top: 40px;
 
 }
 
@@ -79,6 +80,7 @@ body {
     background-color: #000;
     border-radius: 10px;
     border: none;
+    margin-left: 40px;
 }
 
 .small-img {
@@ -93,6 +95,7 @@ body {
 
 .service {
     padding: 50px;
+    padding-left: 30px;
 }
 
 .service-container2 {
@@ -268,7 +271,7 @@ input ,textarea{
     }
 
     .small-img {
-        display: none;
+        display:none;
     }
 
     .service-container1 {

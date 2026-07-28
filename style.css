@@ -196,11 +196,11 @@ body {
 }
 
 .products {
-    padding: 20px;
+    padding: 10px;
     display: flex;
-    gap: 10px;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: center;
+    margin: 60px;
 }
 
 .product-box img {
@@ -258,7 +258,7 @@ input ,textarea{
     margin-left: 200px;
 }
 
-@media screen and (max-width:750px) {
+@media screen and (max-width:760px) {
     .menu-toggle {
         display: block;
     }
@@ -316,6 +316,9 @@ input ,textarea{
     .container button{
         display: block;
         margin: 20px auto;
+        text-align: center;
+    }
+    .sample{
         text-align: center;
     }
    

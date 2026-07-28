@@ -270,9 +270,7 @@ input ,textarea{
     }
 
     .service-container2 {
-        display: grid;
         grid-template-columns: 1fr;
-        gap: 10px;
     }
     .products{
         display: grid;

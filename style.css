@@ -393,26 +393,31 @@ body {
         height: 220px;
         
     }
+    
     .header h2{
-        font-size: 1.5rem;
-        margin-bottom: 10px;
-        line-height: 1.2;
-        text-align: center;
+        width: 90%;
+        font-size: 15px;
+        font-weight: bold;
+        margin-top: 20px;
+        margin-left: 20px;
     }
     .header p{
-        font-size: 0.9rem;
+         font-size: 12px;
+         margin-left: 20px;
+
     }
+   
     .header-button{
-        margin-left: 40px;
-        padding: 10px 15px;
-        font-size: 0.85rem;
+        display: block;
+        margin-left: 60px;
     }
     .service{
         display: block;
     }
 
     .service-container1 {
-        display: none;
+        display: block;
+        margin-left: 20px;
     }
 
     .service-container2 {
@@ -424,6 +429,9 @@ body {
         justify-content: center;
         gap: 10px;
         padding: 10px;
+    }
+    .sample{
+        text-align: center;
     }
     .news input{
         width: 70%;

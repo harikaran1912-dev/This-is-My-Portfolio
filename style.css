@@ -300,7 +300,7 @@ body {
 }
 
 .contact-box button:hover {
-    background: #A27A86;
+    background: #000;
 }
 
 @media screen and (min-width:760px)and (max-width:1024px) {
